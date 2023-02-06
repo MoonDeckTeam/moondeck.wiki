@@ -1,1 +1,1 @@
-Welcome to the moondeck wiki!
+TODO: add info about https://github.com/FrogTheFrog/moondeck/issues/14
