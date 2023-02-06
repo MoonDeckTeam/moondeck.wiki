@@ -4,7 +4,7 @@ Also check MoonDeck Buddy's [wiki](https://github.com/FrogTheFrog/moondeck-buddy
 
 This issue mostly haunts people using external displays.
 
-Instead of a correctly scaled stream like this:
+Instead of a correctly scaled image like this:
 ![image](https://user-images.githubusercontent.com/22381748/217045547-400eac39-4fe0-4402-b7f3-f48cfd7f4f0f.png)
 
 You might end up with some black borders or otherwise cropped image:
