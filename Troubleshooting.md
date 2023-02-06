@@ -1,3 +1,5 @@
+Also check MoonDeck Buddy's [wiki](https://github.com/FrogTheFrog/moondeck-buddy/wiki)!
+
 # Black borders/Strange resolution/Strange scaling
 
 This issue mostly haunts people using external displays.
