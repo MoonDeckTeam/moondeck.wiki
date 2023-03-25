@@ -20,9 +20,10 @@ So far, there are 2 known sources of this issue:
 
 Make sure the [Sunshine setup](https://github.com/FrogTheFrog/moondeck-buddy/wiki/Sunshine-setup) step has been completed.
 
-In some rare cases the app list is not synced between Sunshine and Moonlight. Manually verify that MoonDeckStream is in the app list, otherwise forget the host and add it again.
-
-If you have multiple host sharing very similar name where only difference is lower-case and upper-case letters, Moonlight might also select an incorrect one to start the stream with.
+If it still does not work, it could be one of the following:
+* In some rare cases the app list is not synced between Sunshine and Moonlight. Manually verify that MoonDeckStream is in the app list, otherwise forget the host and add it again.
+* If you have multiple host sharing very similar name where only difference is lower-case and upper-case letters, Moonlight might also select an incorrect one to start the stream with.
+* You still have Nvidia Gamestream enabled and the Moonlight tries to connect it instead of Sunshine.
 
 ## Controller input is not working
 
