@@ -28,3 +28,26 @@ If it still does not work, it could be one of the following:
 ## Controller input is not working
 
 This is a Sunshine or Moonlight issue. If migrating from Sunshine version <0.17, they recommend to do a complete reinstall. Otherwise try reinstalling `ViGEmBus` (on Windows) or asking on their Discord for support.
+
+## Buddy appears offline/cannot be paired
+
+### Make sure that Buddy server is up and running.
+
+Enter the following on the host PC in a web browser (assuming that you did not change the port):
+`https://localhost:59999/apiVersion`
+
+You should see something along the lines of:
+![image](https://github.com/FrogTheFrog/moondeck/assets/22381748/972c5274-4458-47cc-8180-ad4cc5888ea9)
+
+This means that everything is OK **if** it is complaining about self signed certificate.
+
+#### ERR_SSL_VERSION_OR_CIPHER_MISMATCH
+
+If you're getting this error code instead, you need to downgrade the SSL protocol version to TLS 1.2 (see [SSL protocol](https://github.com/FrogTheFrog/moondeck-buddy/wiki/Configuration#ssl-protocol)). Don't forget to restart Buddy afterwards!
+
+### Make sure that Buddy is not blocked by the firewall
+
+Either add a firewall rule or make sure you have clicked "allow" when the Buddy was first launched.
+Buddy should reachable on SteamDeck's web browser by entering `https://<host_ip>:<buddy_port>/apiVersion` (see section above on how the page should look like).
+
+
