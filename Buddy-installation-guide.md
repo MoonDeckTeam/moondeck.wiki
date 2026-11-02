@@ -41,10 +41,8 @@ Install the [moondeckbuddy-appimage](https://aur.archlinux.org/packages/moondeck
 
 Start MoonDeckBuddy or MoonDeckStream from the CLI with:
 
-```
-$ MoonDeckBuddy
-$ MoonDeckStream
-```
+    $ MoonDeckBuddy
+    $ MoonDeckStream
 
 Continue [Step 3](#step-3-1) in Linux install below.
 
@@ -63,16 +61,14 @@ Setup the AppImage however you want or just apply `chmod +x` to the file.
 The AppImage contains 2 binaries `MoonDeckBuddy` and `MoonDeckStream`. By default, when executing `MoonDeckBuddy.AppImage` the `MoonDeckBuddy` binary is executed.
 
 A specific binary can be executed like this:
-```
-$ MoonDeckBuddy.AppImage --exec MoonDeckBuddy  # This will invoke MoonDeckBuddy binary
-$ MoonDeckBuddy.AppImage --exec MoonDeckStream # This will invoke MoonDeckStream binary
-```
+
+    $ MoonDeckBuddy.AppImage --exec MoonDeckBuddy  # This will invoke MoonDeckBuddy binary
+    $ MoonDeckBuddy.AppImage --exec MoonDeckStream # This will invoke MoonDeckStream binary
 
 Another option is to create a symlink that contains the correct binary name. For example:
-```
-$ ln -s <some_path>/MoonDeckBuddy.AppImage ./MoonDeckStream
-$ ./MoonDeckStream # This will invoke MoonDeckStream binary
-```
+
+    $ ln -s <some_path>/MoonDeckBuddy.AppImage ./MoonDeckStream
+    $ ./MoonDeckStream # This will invoke MoonDeckStream binary
 
 ### Step 3
 
@@ -104,8 +100,9 @@ Also if you remove the app without turning it off, you will need to remove it.
 ### Linux
 
 It creates 2 `systemd` services:
-  - `moondeckbuddy.service` - responsible for starting the `MoonDeckBuddy` in a **headless** mode.
-  - `moondeckbuddy-gui-session.service` - it attaches itself to `xdg-desktop-autostart.target` and restarts the `MoonDeckBuddy` in a **GUI** mode when the DE session is running (**GUI** mode needs display to be available, otherwise the app will crash). When the DE session is about to end, `MoonDeckBuddy` will be restarted again in the **headless** mode.
+
+*   `moondeckbuddy.service` - responsible for starting the `MoonDeckBuddy` in a **headless** mode.
+*   `moondeckbuddy-gui-session.service` - it attaches itself to `xdg-desktop-autostart.target` and restarts the `MoonDeckBuddy` in a **GUI** mode when the DE session is running (**GUI** mode needs display to be available, otherwise the app will crash). When the DE session is about to end, `MoonDeckBuddy` will be restarted again in the **headless** mode.
 
 These 2 services keep the `MoonDeckBuddy` alive when switching between the SteamDeck's Desktop and GameMode modes, for example. However, for the first time you need to manually restart the device in order for the services to kick in or you need exit `MoonDeckBuddy` first and then start them manually: `systemctl --user start moondeckbuddy && systemctl --user start moondeckbuddy-gui-session`.
 

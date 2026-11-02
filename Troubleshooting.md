@@ -1,4 +1,4 @@
-## [SteamDeck] Black borders/Strange resolution/Strange scaling
+## \[SteamDeck] Black borders/Strange resolution/Strange scaling
 
 This issue mostly haunts people using external displays.
 
@@ -16,7 +16,7 @@ The external display is selected as a primary one. For some reason this can real
 
 #### Issue 2
 
-The Moonlight's display resolution used by Gamescope is set to anything other than the actual display size. It should at **least** be set to native: 
+The Moonlight's display resolution used by Gamescope is set to anything other than the actual display size. It should at **least** be set to native:
 ![image](images/scaling-native.png)
 
 ##### MoonDeck already helps you with this!
@@ -25,27 +25,28 @@ MoonDeck already tries to select the best resolution for Steam games (check the 
 
 For Sunshine apps, MoonDeck allows to set the display resolution for all imported apps at once with a click of a button!
 
-## [SteamDeck] Failed to find application MoonDeckStream
+## \[SteamDeck] Failed to find application MoonDeckStream
 
 Make sure the [Sunshine setup](./Sunshine-setup) step has been completed.
 
 If it still does not work, it could be one of the following:
-* Restart Sunshine (yes, it really helps sometimes).
-* In some rare cases the app list is not synced between Sunshine and Moonlight. Manually verify that MoonDeckStream is in the app list, otherwise forget the host and add it again.
-* If you have multiple host sharing very similar name where only difference is lower-case and upper-case letters, Moonlight might also select an incorrect one to start the stream with.
-* You still have Nvidia Gamestream enabled and the Moonlight tries to connect it instead of Sunshine.
 
-## [Windows + AMD CPU with iGPU] Game starts, but MoonDeck times out
+*   Restart Sunshine (yes, it really helps sometimes).
+*   In some rare cases the app list is not synced between Sunshine and Moonlight. Manually verify that MoonDeckStream is in the app list, otherwise forget the host and add it again.
+*   If you have multiple host sharing very similar name where only difference is lower-case and upper-case letters, Moonlight might also select an incorrect one to start the stream with.
+*   You still have Nvidia Gamestream enabled and the Moonlight tries to connect it instead of Sunshine.
+
+## \[Windows + AMD CPU with iGPU] Game starts, but MoonDeck times out
 
 There is a bug for AMD CPUs with integrated graphics. See [#41](https://github.com/FrogTheFrog/moondeck-buddy/issues/41#issuecomment-1627467014) for more info.
 
 If you have such a CPU, try disabling the iGPU in the Windows' Device Manager or BIOS. It seems to cause more issues than just MoonDeck timing out.
 
-## [Windows] Controller input is not working
+## \[Windows] Controller input is not working
 
 This is a Sunshine or Moonlight issue. If migrating from Sunshine version <0.17, they recommend to do a complete reinstall. Otherwise try reinstalling `ViGEmBus` (on Windows) or asking on their Discord for support.
 
-## [Windows|Linux] Buddy appears offline/cannot be paired
+## \[Windows|Linux] Buddy appears offline/cannot be paired
 
 ### Make sure that Buddy server is up and running.
 
@@ -57,7 +58,7 @@ You should see something along the lines of:
 
 This means that everything is OK **if** it is complaining about self signed certificate.
 
-#### ERR_SSL_VERSION_OR_CIPHER_MISMATCH
+#### ERR\_SSL\_VERSION\_OR\_CIPHER\_MISMATCH
 
 If you're getting this error code instead, you need to downgrade the SSL protocol version to TLS 1.2 (see [Buddy configuration](./Buddy-configuration) page). Don't forget to restart Buddy afterwards!
 
@@ -66,7 +67,7 @@ If you're getting this error code instead, you need to downgrade the SSL protoco
 Either add a firewall rule or make sure you have clicked "allow" when the Buddy was first launched.
 Buddy should reachable on SteamDeck's web browser by entering `https://<host_ip>:<buddy_port>/apiVersion` (see section above on how the page should look like).
 
-## [Windows] Steam's Big Picture mode is launched, but not the game
+## \[Windows] Steam's Big Picture mode is launched, but not the game
 
 The new Big Picture mode has this "Input Tutorial" popup that is shown once when you have a controller plugged in. For this tutorial to be considered done, you needed to just go through it.
 
